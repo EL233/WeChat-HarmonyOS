@@ -1,0 +1,7 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/chatdetail/ChatDetail",
+    "pages/LoginPage"
+  ]
+}
